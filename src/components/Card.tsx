@@ -1,6 +1,12 @@
 import React from 'react'
+import { CardData } from '../hooks/useGameLogic'
 
-const Card = ({card, onClick}) => {
+interface CardProps {
+    card: CardData;
+    onClick: (card: CardData) => void;
+}
+
+const Card: React.FC<CardProps> = ({card, onClick}) => {
     
 
     return (

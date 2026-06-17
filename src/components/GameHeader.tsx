@@ -1,6 +1,12 @@
 import React from 'react'
 
-const GameHeader = ({score, moves, onReset}) => {
+interface GameHeaderProps {
+  score: number;
+  moves: number;
+  onReset: () => void;
+}
+
+const GameHeader: React.FC<GameHeaderProps> = ({score, moves, onReset}) => {
   return (
     <div className='game-header'>
       <h1>Memory Card Game</h1>

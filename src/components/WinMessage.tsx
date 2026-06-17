@@ -1,6 +1,10 @@
 import React from 'react'
 
-const WinMessage = ({moves}) => {
+interface WinMessageProps {
+  moves: number;
+}
+
+const WinMessage: React.FC<WinMessageProps> = ({moves}) => {
   return (
     <div className='win-message'>
       <h2>Congrats</h2>
